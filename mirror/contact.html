@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+	 <meta charset="UTF-8">
+    <title>Contact - Bruce Wayne</title>
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+    <script>
+        function validateForm() {
+            var name = document.forms["contactForm"]["name"].value;
+            var email = document.forms["contactForm"]["email"].value;
+            var subject = document.forms["contactForm"]["subject"].value;
+            var message = document.forms["contactForm"]["message"].value;
+            if (name == "" || email == "" || subject == "" || message == "") {
+                alert("All fields must be filled out");
+                return false;
+            }
+            var emailPattern = /^[a-zA-Z0-9._-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,6}$/;
+            if (!emailPattern.test(email)) {
+                alert("Please enter a valid email address");
+                return false;
+            }
+            return true;
+        }
+    </script>
+</head>
+<body>
+	    <div id="background">
+        <div id="page">
+            <div id="header">
+                <div id="logo">
+                    <div class="container">
+                        <div class="centered">BRUCE WAYNE</div>
+                    </div>
+						<div class="container1">
+						<div class="left">Gotham City</div>
+					</div>
+                </div>
+                <div id="navigation">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">Origin</a></li>
+                        <li><a href="rooms.html">Safehouses</a></li>
+                        <li><a href="dives.html">Training</a></li>
+                        <li><a href="foods.html">Allies</a></li>
+                        <li><a href="news.html">Dossier</a></li>
+                        <li class="selected"><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div id="contents">
+                <div class="box">
+                    <div>
+                        <div id="contact" class="body">
+                            <h1>Contact</h1>
+							<hr><br>
+                            <form name="contactForm" action="index.html" onsubmit="return validateForm()" method="post">
+                                <table>
+                                    <tbody>
+                                        <tr>
+                                            <td>Name:</td>
+                                            <td><input type="text" name="name" class="txtfield"></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Email:</td>
+                                            <td><input type="text" name="email" class="txtfield"></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Subject:</td>
+                                            <td><input type="text" name="subject" class="txtfield"></td>
+                                        </tr>
+                                        <tr>
+                                            <td class="txtarea">Message:</td>
+                                            <td><textarea name="message"></textarea></td>
+                                        </tr>
+                                        <tr>
+                                            <td></td>
+                                            <td><input type="submit" value="" class="btn"></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </form>
+                            <h2>Wayne Enterprises | Vigil Desk</h2>
+                            <p><span>Address:</span> 1007 Mountain Drive, Gotham City</p>
+                            <p><span>Telephone Number:</span>  +1 (000) 000-1940</p>
+							<p><span>Email:</span>signal@wayneenterprises.com</p>
+							<p><span>Urgent channel:</span> Ping the Bat-Signal. Someone is always watching.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="footer">
+            <div>
+	                <ul class="navigation">
+	                    <li><a href="index.html">Home</a></li>
+	                    <li><a href="about.html">Origin</a></li>
+	                    <li><a href="rooms.html">Safehouses</a></li>
+	                    <li><a href="dives.html">Training</a></li>
+	                    <li><a href="foods.html">Allies</a></li>
+	                    <li><a href="news.html">Dossier</a></li>
+	                    <li class="active"><a href="contact.html">Contact</a></li>
+	                </ul>
+	                <div id="connect">
+	                    <a href="https://www.instagram.com/cinnamonhotels/" target="_blank" class="pinterest">IG</a>
+	                    <a href="https://www.facebook.com/CinnamonLifeColombo" target="_blank" class="facebook">FB</a>
+	                    <a href="https://twitter.com/CinnamonHotels" target="_blank" class="twitter">TW</a>
+	                    <a href="https://www.cinnamonhotels.com/cinnamonlife" target="_blank" class="googleplus">Site</a>
+	                </div>
+	            </div>
+            <p>Mabotuwana Jagodage Don Duvishka Vibuda Mansara 22314024 · Bruce Wayne Vigil · All Rights Reserved</p>
+        </div>
+	</div>
+</body>
+</html>

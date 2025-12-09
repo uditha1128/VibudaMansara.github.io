@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>Bruce Wayne | Gotham Vigil</title>
+	<link rel="stylesheet" href="css/style.css" type="text/css">
+</head>
+<body>
+    <div id="background">
+        <div id="page">
+            <div id="header">
+                <div id="logo">
+                    <div class="container">
+                        <div class="centered">BRUCE WAYNE</div>
+                    </div>
+                    <div class="container1">
+                        <div class="left">Gotham City</div>
+                    </div>
+                </div>
+                <div id="navigation">
+                    <ul>
+                        <li class="selected">
+                            <a href="index.html">Home</a>
+                        </li>
+                        <li>
+                            <a href="about.html">Origin</a>
+                        </li>
+                        <li>
+                            <a href="rooms.html">Safehouses</a>
+                        </li>
+                        <li>
+                            <a href="dives.html">Training</a>
+                        </li>
+                        <li>
+                            <a href="foods.html">Allies</a>
+                        </li>
+                        <li>
+                            <a href="news.html">Dossier</a>
+                        </li>
+                        <li>
+                            <a href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div id="contents">
+				<div id="welcome-banner" aria-live="polite"></div>
+
+				<div class="mustache-hero">
+					<div class="hero-left">
+						<div class="moustache-emblem" aria-hidden="true"></div>
+						<h1>The Mask &amp; The Man</h1>
+						<p>Bruce Wayne funds the sunrise and guards the night. This page lifts the curtain on the work between boardrooms and rooftops—kept sharp, honest, and ready.</p>
+						<div class="hero-actions">
+							<button class="button" onclick="window.location.href='about.html'">View Origin</button>
+							<button class="button ghost" onclick="window.location.href='news.html'">Read Dossier</button>
+						</div>
+					</div>
+					<div class="hero-right">
+						<div class="hero-stat">
+							<span class="stat-number">24</span>
+							<span class="stat-label">safehouses</span>
+						</div>
+						<div class="hero-stat">
+							<span class="stat-number">8</span>
+							<span class="stat-label">allies on call</span>
+						</div>
+						<div class="hero-stat">
+							<span class="stat-number">0</span>
+							<span class="stat-label">lives abandoned</span>
+						</div>
+					</div>
+				</div>
+
+				<section class="signal-console">
+					<div class="console-copy">
+						<h2>Call the signal</h2>
+						<p>Dispatch a mission note and the system will route it to the right channel—intel, rescue, or tech support. Try it, Gotham needs you.</p>
+						<label for="missionInput">What does Gotham need right now?</label>
+						<div class="input-row">
+							<input id="missionInput" type="text" placeholder="e.g. Secure the Narrows bridge">
+							<button id="missionButton" type="button">Send</button>
+						</div>
+						<div id="missionOutput" class="mission-output">Awaiting your call.</div>
+					</div>
+					<div class="console-side">
+						<h3>Tonight's tools</h3>
+						<ul>
+							<li>Adaptive armor tuned for rooftop landings</li>
+							<li>EMP batarangs calibrated for drones</li>
+							<li>Encrypted comms for Oracle and the family</li>
+						</ul>
+					</div>
+				</section>
+
+				<section class="pulse-panel">
+					<div class="pulse-copy">
+						<h2>Shadow forecast</h2>
+						<p>Drop a location and noise level. The console predicts how many minutes Bruce would take to reach it.</p>
+						<div class="pulse-inputs">
+							<input id="pulseLocation" type="text" placeholder="e.g. Crime Alley, Bowery">
+							<input id="pulseNoise" type="number" min="0" max="100" placeholder="Noise level 0-100">
+							<button id="pulseButton" type="button">Estimate arrival</button>
+						</div>
+						<div id="pulseResult" class="mission-output">Awaiting coordinates.</div>
+					</div>
+					<div class="pulse-visual">
+						<div class="pulse-orb"></div>
+						<div class="pulse-orb shadow"></div>
+						<div class="pulse-orb signal"></div>
+					</div>
+				</section>
+
+				<section class="callout-panel">
+					<div class="callout-header">
+						<h2>Forge your vigilante call sign</h2>
+						<p>Dial in your stealth level and turf, then let the Cave assign you a role.</p>
+					</div>
+					<div class="callout-controls">
+						<input id="aliasInput" type="text" placeholder="Choose a codename">
+						<select id="zoneSelect">
+							<option value="Narrows">The Narrows</option>
+							<option value="Bowery">Bowery rooftops</option>
+							<option value="Diamond District">Diamond District</option>
+							<option value="Gotham River">Gotham River locks</option>
+						</select>
+						<label for="stealthRange">Stealth calibration</label>
+						<input id="stealthRange" type="range" min="0" max="100" value="60">
+						<button id="callSignButton" type="button">Generate profile</button>
+					</div>
+					<div class="callout-output">
+						<div id="callSignOutput">Awaiting your codename.</div>
+						<div class="stealth-meter">
+							<div id="stealthBar" style="width: 60%;"></div>
+						</div>
+					</div>
+				</section>
+
+                <div id="main">
+                    <div class="box">
+                        <div>
+                            <div>
+                                <h3><a href="news.html">Latest Intel</a></h3>
+                                <ul>
+                                    <li>
+                                        <div class="container5">
+                                        <h1>Wayne Foundation</h1>
+                                        <p>Funding outreach, shelters, and tech labs across Gotham to counter the damage crime families leave behind.</p>
+                                        <div class="button" onclick="window.location.href='news.html'">VIEW DOSSIER</div>
+                                    </div>
+                                    <hr>
+                                    <div class="container5">
+                                        <h1>Midnight patrol routes</h1>
+                                        <p>Optimized glide paths from Wayne Tower to the Narrows, Bowery, and Old Gotham—timed to beat gridlock and spotlights.</p>
+                                        <div class="button" onclick="window.location.href='dives.html'">SEE TRAINING</div>
+                                    </div>
+                                    <br>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="sidebar">
+                    <div class="section">
+                        <a class="art-panel skyline" href="rooms.html" aria-label="Safehouse rooftops preview"></a>
+                    </div>
+                    <div class="section">
+                        <a class="art-panel training" href="dives.html" aria-label="Training grounds preview"></a>
+                    </div>
+                    <div class="section">
+                        <a class="art-panel allies" href="foods.html" aria-label="Allies briefings preview"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="footer">
+            <div>
+                <ul class="navigation">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">Origin</a></li>
+                    <li><a href="rooms.html">Safehouses</a></li>
+                    <li><a href="dives.html">Training</a></li>
+                    <li><a href="foods.html">Allies</a></li>
+                    <li><a href="news.html">Dossier</a></li>
+                    <li class="active"><a href="contact.html">Contact</a></li>
+                </ul>
+                <div id="connect">
+                    <a href="https://www.instagram.com/cinnamonhotels/" target="_blank" class="pinterest">IG</a>
+                    <a href="https://www.facebook.com/CinnamonLifeColombo" target="_blank" class="facebook">FB</a>
+                    <a href="https://twitter.com/CinnamonHotels" target="_blank" class="twitter">TW</a>
+                    <a href="https://www.cinnamonhotels.com/cinnamonlife" target="_blank" class="googleplus">Site</a>
+                </div>
+            </div>
+            <p>Mabotuwana Jagodage Don Duvishka Vibuda Mansara 22314024 · Bruce Wayne Vigil · All Rights Reserved</p>
+        </div>
+    </div>
+	<script>
+		// Only runs on the home page: greet visitors and wire up the console
+		document.addEventListener('DOMContentLoaded', function() {
+			var banner = document.getElementById('welcome-banner');
+			if (banner) {
+				var hour = new Date().getHours();
+				var timeLabel = hour < 12 ? 'morning' : (hour < 18 ? 'evening' : 'night');
+				banner.textContent = 'Good ' + timeLabel + ', Gotham is under our watch.';
+				banner.classList.add('banner-show');
+			}
+
+				var button = document.getElementById('missionButton');
+				var input = document.getElementById('missionInput');
+				var output = document.getElementById('missionOutput');
+			var callButton = document.getElementById('callSignButton');
+			var aliasInput = document.getElementById('aliasInput');
+			var zoneSelect = document.getElementById('zoneSelect');
+			var stealthRange = document.getElementById('stealthRange');
+			var callOutput = document.getElementById('callSignOutput');
+			var stealthBar = document.getElementById('stealthBar');
+			var pulseButton = document.getElementById('pulseButton');
+			var pulseLocation = document.getElementById('pulseLocation');
+			var pulseNoise = document.getElementById('pulseNoise');
+			var pulseResult = document.getElementById('pulseResult');
+
+			function routeMission() {
+				var note = input.value.trim();
+				if (!note) {
+					output.textContent = 'No intel? Type a request and I will route it.';
+					output.classList.add('warning');
+					return;
+				}
+				var routes = ['Oracle will trace it.', 'Nightwing is en route.', 'Alfred is prepping gear.', 'The Batmobile is rolling.'];
+				var route = routes[Math.floor(Math.random() * routes.length)];
+				output.textContent = '"' + note + '" — ' + route;
+				output.classList.remove('warning');
+				input.value = '';
+			}
+
+			function forgeCallSign() {
+				var alias = aliasInput.value.trim() || 'Shadow';
+				var zone = zoneSelect.value;
+				var stealth = stealthRange.value;
+				var roles = ['Intel Runner', 'Glide Scout', 'Ground Anchor', 'Signal Watch'];
+				var role = roles[Math.floor(stealth / 25)];
+				callOutput.textContent = alias + ' assigned to ' + zone + ' as ' + role + ' (stealth ' + stealth + '%).';
+				stealthBar.style.width = stealth + '%';
+				if (stealth < 35) {
+					stealthBar.className = 'low';
+				} else if (stealth < 70) {
+					stealthBar.className = 'mid';
+				} else {
+					stealthBar.className = 'high';
+				}
+			}
+
+			function predictArrival() {
+				var location = pulseLocation.value.trim();
+				var noise = parseInt(pulseNoise.value, 10);
+				if (!location || isNaN(noise)) {
+					pulseResult.textContent = 'Feed me a location and a noise reading (0-100).';
+					pulseResult.classList.add('warning');
+					return;
+				}
+				noise = Math.min(100, Math.max(0, noise));
+				var baseMinutes = 4;
+				var delay = Math.round((noise / 20) + Math.random() * 3);
+				var eta = baseMinutes + delay;
+				pulseResult.textContent = 'Routing to ' + location + '. Expect Bruce in ' + eta + ' minutes—stay low and keep comms quiet.';
+				pulseResult.classList.remove('warning');
+			}
+
+			if (button && input && output) {
+				button.addEventListener('click', routeMission);
+				input.addEventListener('keydown', function(evt) {
+					if (evt.key === 'Enter') {
+						evt.preventDefault();
+						routeMission();
+					}
+				});
+			}
+
+			if (callButton && aliasInput && zoneSelect && stealthRange) {
+				callButton.addEventListener('click', forgeCallSign);
+				stealthRange.addEventListener('input', forgeCallSign);
+			}
+
+			if (pulseButton && pulseLocation && pulseNoise) {
+				pulseButton.addEventListener('click', predictArrival);
+			}
+		});
+	</script>
+</body>
+</html>
